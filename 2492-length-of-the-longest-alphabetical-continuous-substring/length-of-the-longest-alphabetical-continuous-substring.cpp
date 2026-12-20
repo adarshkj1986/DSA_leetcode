@@ -1,10 +1,10 @@
 class Solution {
 public:
     int longestContinuousSubstring(string s) {
-        int count=1;
         int max_count=1;
+        int count=1;
         for(int i=1;i<s.size();i++){
-            if(int(s[i])-int(s[i-1])==1){
+            if(s[i]-s[i-1]==1){
                 count++;
             }
             else{
